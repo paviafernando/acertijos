@@ -1,0 +1,19 @@
+{
+  "id": "acertijos",
+  "name": "Acertijos",
+  "name_en": "Brainy Riddles",
+  "emoji": "🧠",
+  "color": "#8f7bff",
+  "group": "Ingenio",
+  "order": 32,
+  "desc": "El lobo, la oveja y la plantita, y 36 acertijos animados más para pensar en familia.",
+  "desc_en": "The wolf, the sheep and the plant, plus 36 more animated riddles to solve together.",
+  "tags": ["🧩 37 acertijos", "💡 Pistas y solución", "👑 Modo princesa", "🌐 Español / English"],
+  "tags_en": ["🧩 37 riddles", "💡 Hints and solution", "👑 Princess mode", "🌐 Español / English"],
+  "url": "https://acertijos.vercel.app",
+  "players": { "min": 1, "max": 8 },
+  "tv": "/?hub={code}",
+  "pad": "/?c={code}&hub={code}",
+  "solo": "/",
+  "offline": "/"
+}

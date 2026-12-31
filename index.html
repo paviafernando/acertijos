@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#1b1140">
+<meta name="description" content="Acertijos animados para pensar en familia: el lobo, la oveja y la plantita, baldes, ranas, puentes, balanzas y detectives.">
+<title>Acertijos</title>
+<meta name="claude:search" content="Acertijos animados para pensar en familia. Cruzá el río con el lobo, la oveja y la plantita, medí agua con baldes, cambiá ranas de lado, cruzá un puente de noche, mudá la torre de aros, encontrá la moneda falsa y descubrí quién miente. 37 puzzles con pistas, solución animada, estrellas y gorros, con animales cabezones de historieta. Español e inglés. Juego de lógica, river crossing puzzles, brain teasers.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="cv"></canvas>
+<div id="shade"></div>
+<div id="scan" class="hidden"></div>
+<div id="hots"></div>
+
+<div id="top">
+  <button class="ib" id="homeBtn" aria-label="Volver"><img id="homeI" src="img/ui/volver.webp" alt=""></button>
+  <span class="sp"></span>
+  <div id="langSeg"><button data-lang="es">ES</button><button data-lang="en">EN</button><button data-lang="both">🔁</button><button id="other" aria-label="Escuchar en el otro idioma">🔊</button></div>
+  <button class="ib hs" id="princessBtn" aria-label="Modo princesa"><img src="img/ui/princesa.webp" alt=""></button>
+  <button class="ib hs" id="soundBtn" aria-label="Sonido"><img id="soundI" src="img/ui/sonido.webp" alt=""></button>
+  <button class="ib" id="fsBtn" aria-label="Pantalla completa"><img src="img/ui/pantalla.webp" alt=""></button>
+</div>
+
+<section id="start" class="screen"></section>
+<section id="worlds" class="screen hidden"></section>
+<section id="levels" class="screen hidden"></section>
+<section id="opts" class="screen hidden"></section>
+<section id="hats" class="screen hidden"></section>
+<section id="game" class="screen hidden">
+  <div id="gTop"></div>
+  <div id="gLog"></div>
+  <div id="quien"></div>
+  <div id="gCols"></div>
+  <div id="gCap" class="hidden"></div>
+  <div id="gBot"><div id="solbar" class="hidden"></div><div id="gAct"></div><div id="gTools"></div></div>
+</section>
+<section id="pad" class="screen hidden"></section>
+
+<div id="load" class="hidden"><img src="img/ui/cerebro.webp" alt=""></div>
+<div id="ov" class="hidden"></div>
+<div id="toast"></div>
+<canvas id="fx"></canvas>
+
+<script src="js/vendor/peerjs.min.js"></script>
+<script src="js/vendor/qrcode.js"></script>
+<script src="js/arte.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/levels.js"></script>
+<script src="js/dichos.js"></script>
+<script src="js/textos.js"></script>
+<script src="js/voces.js"></script>
+<script src="js/vista.js"></script>
+<script src="js/mesas.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
