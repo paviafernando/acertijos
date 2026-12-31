@@ -10,7 +10,7 @@
   "desc_en": "The wolf, the sheep and the plant, plus 36 more animated riddles to solve together.",
   "tags": ["🧩 37 acertijos", "💡 Pistas y solución", "👑 Modo princesa", "🌐 Español / English"],
   "tags_en": ["🧩 37 riddles", "💡 Hints and solution", "👑 Princess mode", "🌐 Español / English"],
-  "url": "https://acertijos.vercel.app",
+  "url": "https://acertijos-lime.vercel.app",
   "players": { "min": 1, "max": 8 },
   "tv": "/?hub={code}",
   "pad": "/?c={code}&hub={code}",
